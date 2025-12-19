@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayush's Portfolio</title>
+
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      text-decoration: none;
+      scroll-behavior: smooth;
+      font-family: "Poppins";
+    }
+
+    :root {
+      --bg-color: #080808;
+      --second-bg-color: #101010;
+      --text-color: #ffffff;
+      --main-color: #ea580c;
+    }
+
+    html {
+      font-size: 60%;
+      overflow-x: hidden;
+    }
+
+    body {
+      background: var(--bg-color);
+      color: var(--text-color);
+    }
+
+    /* HEADER */
+    .header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      padding: 4rem 15%;
+      background: rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 3rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    span {
+      background: linear-gradient(270deg, #ff9500 10%, #ffff00 100%);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .navbar a {
+      font-size: 1.8rem;
+      color: #ffffff;
+      margin-left: 4rem;
+      border-bottom: 3px solid transparent;
+    }
+
+    .navbar a:hover {
+      color: #ffff00;
+      border-bottom: 3px solid #ffff00;
+    }
+
+    .gradient-btn {
+      font-size: 1.8rem;
+      padding: 1rem 2rem;
+      border-radius: 3rem;
+      background: linear-gradient(270deg, #ff9500 10%, #ffff00 100%);
+      color: #ffffff;
+      border: none;
+      cursor: pointer;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 10rem 15%;
+    }
+
+    /* HOME */
+    .home {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15rem;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      text-align: right;
+      align-items: flex-end;
+    }
+
+    .content h1 {
+      font-size: 8rem;
+      color: #ffffff;
+    }
+
+    .content h3 {
+      font-size: 4rem;
+      color: #ffffff;
+    }
+
+    .content p {
+      font-size: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .home-img img {
+      width: 32vw;
+      border-radius: 50%;
+      box-shadow: 0 0 25px #ffff00;
+    }
+
+    .social-icons a {
+      font-size: 3rem;
+      padding: 1rem;
+      border: 2px solid #ffff00;
+      border-radius: 50%;
+      color: #ffff00;
+      margin: 3rem 0.5rem;
+      display: inline-flex;
+    }
+
+    .btn {
+      padding: 1rem 3rem;
+      background: #ffff00;
+      color: #080808;
+      border-radius: 3rem;
+      font-size: 1.8rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+
+    /* ABOUT */
+    .about {
+      background: var(--second-bg-color);
+      display: flex;
+      align-items: center;
+      gap: 10rem;
+    }
+
+    .about-img img {
+      width: 32vw;
+      border-radius: 50%;
+      box-shadow: 0 0 25px #ffff00;
+    }
+
+    .about-content h2 {
+      font-size: 7rem;
+    }
+
+    .about-content p {
+      font-size: 1.8rem;
+    }
+
+    /* SKILLS */
+    .heading {
+      text-align: center;
+      font-size: 7rem;
+      margin-bottom: 5rem;
+    }
+
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .skills-box {
+      background: #ffff00;
+      border-radius: 3rem;
+      padding: 4rem;
+      transition: 0.3s;
+    }
+
+    .skills-box:hover {
+      background: var(--second-bg-color);
+      color: #ffff00;
+      border: 5px solid #ffff00;
+    }
+
+    .skills-info {
+      text-align: center;
+    }
+
+    .skills-info i {
+      font-size: 8rem;
+    }
+
+    .skills-info h4 {
+      font-size: 4rem;
+      margin: 2rem 0;
+    }
+
+    .skills-info p {
+      font-size: 1.4rem;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#home" class="logo">Ayush <span>Kushwaha</span></a>
+
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contacts</a>
+    </nav>
+
+    <button class="gradient-btn">Contact Me</button>
+  </header>
+
+  <section class="home" id="home">
+    <div class="content">
+      <h1>Hi, It's <span>Ayush</span></h1>
+      <h3>I'm a <span>Web Developer</span></h3>
+      <p>A student and beginner web developer who enjoys learning HTML, CSS and JavaScript.</p>
+
+      <div class="social-icons">
+        <a href="#"><i class="bx bxl-github"></i></a>
+        <a href="https://www.youtube.com/@Forker7"><i class="bx bxl-youtube"></i></a>
+        <a href="#"><i class="bx bxl-discord-alt"></i></a>
+      </div>
+
+      <a href="#contact" class="btn">Contact</a>
+    </div>
+
+    <div class="home-img">
+      <img src="Ayush (1).png" alt="">
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="Ayush (1).png" alt="">
+    </div>
+
+    <div class="about-content">
+      <h2>About <span>Me</span></h2>
+      <p>Hi, I’m Ayush Kushwaha. I enjoy coding, sports like cricket and table tennis, and learning new technologies.
+      </p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2 class="heading">Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skills-box">
+        <div class="skills-info">
+          <i class="bx bx-html5"></i>
+          <h4>HTML</h4>
+          <p>Creating structured web pages using HTML.</p>
+        </div>
+      </div>
+
+      <div class="skills-box">
+        <div class="skills-info">
+          <i class="bx bx-css3"></i>
+          <h4>CSS</h4>
+          <p>Styling websites with colors, layouts, and animations.</p>
+        </div>
+      </div>
+
+      <div class="skills-box">
+        <div class="skills-info">
+          <i class="bx bx-javascript"></i>
+          <h4>JavaScript</h4>
+          <p>Adding interactivity and dynamic behavior.</p>
+        </div>
+      </div>
+
+      <div class="skills-box">
+        <div class="skills-info">
+          <i class="bx bx-android"></i>
+          <h4>MIT App Inventor</h4>
+          <p>Building simple mobile applications.</p>
+        </div>
+      </div>
+
+      <div class="skills-box">
+        <div class="skills-info">
+          <i class="bx bx-dino"></i>
+          <h4>Scratch</h4>
+          <p>Creating games and animations.</p>
+        </div>
+      </div>
+
+      <div class="skills-box">
+        <div class="skills-info">
+          <i class="bx bx-cricket"></i>
+          <h4>Cricket</h4>
+          <p>Teamwork, discipline, and batting skills.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+
+</html>

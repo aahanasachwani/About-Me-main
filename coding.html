@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom, #ffffff, #a4c4ff);
+        color: #fff;
+        margin: 0;
+        padding: 0;
+      }
+
+      .navbar-brand {
+        margin-left: 15px; /* moves logo slightly to the right */
+      }
+
+      #img1 {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 3px solid #c881ff;
+        object-fit: cover;
+        margin-bottom: 10px;
+        box-shadow: 0 0 15px #c881ff;
+      }
+
+      html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}   
+     footer {
+            background-color: #bd72fa;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+             position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: #c081f7;
+        color: #fff;
+        text-align: center;
+        padding: 5px 10;
+        z-index: 100;
+        height: 50px;
+        }
+
+        .projects-section {
+max-width: 1000px;
+margin: 60px auto;
+padding: 20px;
+text-align: center;
+}
+
+
+.projects-section h1 {
+font-size: 36px;
+margin-bottom: 8px;
+}
+
+
+.projects-section p {
+color: #f1f1f1;
+margin-bottom: 40px;
+}
+
+
+.projects-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 20px;
+}
+
+
+.project-card {
+background: #ffffff;
+color: #333;
+padding: 22px;
+border-radius: 14px;
+box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+text-align: left;
+}
+
+
+.project-card h3 {
+margin: 0 0 10px;
+font-size: 20px;
+}
+
+
+.project-card p {
+font-size: 14px;
+color: #555;
+margin-bottom: 14px;
+}
+
+
+.project-links a {
+display: inline-block;
+margin-right: 10px;
+padding: 8px 14px;
+font-size: 13px;
+text-decoration: none;
+border-radius: 6px;
+background: #6c63ff;
+color: #fff;
+}
+
+
+.project-links a:hover {
+opacity: 0.9;
+}
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <a class="navbar-brand" href="#">
+        <img
+          src="channels4_profile.jpg"
+          id="img1"
+          width="30"
+          height="30"
+          class="d-inline-block align-top"
+          alt=""
+        />
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <!-- removed ms-auto so links stay on the left -->
+          <li class="nav-item active">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacts.html">Contacts</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="hobbies.html">Hobbies</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="coding.html">Coding Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery & Game Clips</a>
+          </li>
+          <li class="nav-item">
+              <a class="nav-link" href="gaming.html">Gaming</a>
+            </li>
+        </ul>
+      </div>
+    </nav>
+    
+    <section class="projects-section">
+<h1>My Coding Projects</h1>
+<p>Projects you can view and try</p>
+
+
+<div class="projects-grid">
+
+
+<div class="project-card">
+<h3>🎲 Rolling Dice</h3>
+<p>A simple JavaScript dice with start, stop, and reset features.</p>
+<div class="project-links">
+
+<a href="https://github.com/Forker7/Day-36-Rolling-Dice-app-using-JS.git">Source Code</a>
+</div>
+</div>
+
+
+<div class="project-card">
+<h3>⏱️ Stopwatch</h3>
+<p>A simple Javasricpt stopwatch with start, stop and roll.</p>
+<div class="project-links">
+
+<a href="https://github.com/Forker7/Day-35-Stopwatch-using-JS.git">Source Code</a>
+</div>
+</div>
+
+
+<div class="project-card">
+<h3>⏰ Digital Clock</h3>
+<p>Digital CLock built with HTML and JS.</p>
+<div class="project-links">
+
+<a href="https://github.com/Forker7/New-folder.git">Source Code</a>
+</div>
+
+
+</div>
+
+<div class="project-card">
+<h3>📃 To Do List</h3>
+<p>To Do List built with HTML and JS.</p>
+<div class="project-links">
+
+<a href="https://github.com/Forker7/New-folder.git">Source Code</a>
+</div>
+</div>
+</section>
+
+
+</body>
+     <footer>
+    <p>© 2025 Ayush Kushwaha. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

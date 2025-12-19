@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom, #98d7ff, #77a7ff);
+        color: #fff;
+        margin: 0;
+        padding: 0;
+      }
+
+      .navbar-brand {
+        margin-left: 15px; /* moves logo slightly to the right */
+      }
+
+      img {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 3px solid #c881ff;
+        object-fit: cover;
+        margin-bottom: 10px;
+        box-shadow: 0 0 15px #c881ff;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      footer {
+        background-color: #bd72fa;
+        color: #fff;
+        text-align: center;
+        padding: 20px 0;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: #c081f7;
+        color: #fff;
+        text-align: center;
+        padding: 5px 10;
+        z-index: 100;
+        height: 50px;
+      }
+
+      .ee {
+        flex: 1; /* takes remaining space */
+        padding: 20px;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        color: #333;
+      }
+
+      .skills-section {
+        max-width: 900px;
+        margin: 60px auto;
+        padding: 20px;
+      }
+
+      .skills-section h1 {
+        text-align: center;
+        margin-bottom: 10px;
+      }
+
+      .skills-section p {
+        text-align: center;
+        margin-bottom: 40px;
+        color: #666;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .skill-card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      }
+
+      .skill-card h3 {
+        margin-bottom: 10px;
+        font-size: 18px;
+      }
+
+      .skill-card ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .skill-card ul li {
+        padding: 6px 0;
+        border-bottom: 1px solid #eee;
+        font-size: 14px;
+      }
+
+      .skill-card ul li:last-child {
+        border-bottom: none;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <a class="navbar-brand" href="#">
+        <img
+          src="channels4_profile.jpg"
+          id="img1"
+          width="30"
+          height="30"
+          class="d-inline-block align-top"
+          alt=""
+        />
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <!-- removed ms-auto so links stay on the left -->
+          <li class="nav-item active">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacts.html">Contacts</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="hobbies.html">Hobbies</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="coding.html">Coding Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery & Game Clips</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gaming.html">Gaming</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="skills-section">
+      <h1>My Skills</h1>
+      <p>Things I am learning and working with</p>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>💻 Coding</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3>🏓Table Tennis</h3>
+          <ul>
+            <li>Fast serves</li>
+            <li>Good defender</li>
+            <li>Good with Smashes</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3>🎮Gaming</h3>
+          <ul>
+            <li>Dead shot</li>
+            <li>Blue lock</li>
+            <li>Minecraft</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3>⚡ Other</h3>
+          <ul>
+            <li>Math Genius</li>
+            <li>Chess</li>
+            <li>Robotics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <h2 id="ee"></h2>
+    <footer>
+      <p>© 2025 Ayush Kushwaha. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
